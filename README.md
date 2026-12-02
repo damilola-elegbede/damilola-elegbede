@@ -1,36 +1,28 @@
 # Damilola Elegbede
 
-**Engineering Leader** · Platform Systems · Agentic AI Infrastructure · Boulder, CO
+**Engineering executive** · AI agent systems · leadership development · Boulder, CO
 
-I build compounding platforms — systems that get more reliable as they grow, not fragile heroics.
-Most of my work lives in private repos under [@damilola-elegbede-org](https://github.com/damilola-elegbede-org);
-the case studies below describe what's behind them.
+I design platforms, agent systems and teams for adoption: built once, then taken up far beyond where they started.
+I still write the code.
 
-[Architecture write-ups](https://damilola-elegbede-org.github.io) · [damilola.tech](https://www.damilola.tech) · [LinkedIn](https://www.linkedin.com/in/damilola-elegbede/)
+[Case studies](https://damilola.tech/github) · [damilola.tech](https://www.damilola.tech/?utm_source=github&utm_medium=bio) · [LinkedIn](https://www.linkedin.com/in/damilola-elegbede/)
 
 ## Selected work
 
-**[BareClaude — an agentic operating system](https://damilola-elegbede-org.github.io/bareclaude.html)** · _private, architecture write-up_
-A Claude-powered agent (Clara) runs engineering and life ops autonomously: launchd scheduling,
-a queue worker, budget caps, and a dedicated identity — the agent files requests; a human owns review and merge.
+| Case                                                                              | What it is                                                                                              | Scale                              |
+| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ---------------------------------- |
+| [D's Claude: built, then simplified](https://damilola.tech/github/ds-claude.html) | A personal AI operations system, simplified from a 19-agent fleet to plain Claude on 11 scheduled tasks | 1,763 merged PRs in the fleet repo |
+| [A Lo Cubano Boulder Fest](https://damilola.tech/github/boulderfest.html)         | Ticketing, two payment rails and door check-in for a live festival                                      | 569 merged PRs                     |
+| [damilola.tech](https://damilola.tech/github/damilola-tech.html)                  | An AI résumé pipeline that is not allowed to invent anything                                            | 3,841 tests                        |
+| [claude-config](https://github.com/damilola-elegbede-org/claude-config)           | The skills, hooks and gates that govern every agent session                                             | 386 merged PRs                     |
 
-**[claude-config](https://github.com/damilola-elegbede-org/claude-config)** · _public_
-Versioned agent configuration — skills, hooks, and decision gates deployed across the fleet, with tests for every hook.
-
-**[A Lo Cubano Boulder Fest platform](https://damilola-elegbede-org.github.io/boulderfest.html)** · _private, architecture write-up_
-Full-stack event platform (Vercel serverless, libSQL/Turso, Stripe and PayPal) — ticketing, QR check-in, and operations for a live festival.
-
-**[damilola.tech](https://damilola-elegbede-org.github.io/damilola-tech.html)** · _private source, [live site](https://damilola.tech)_
-Portfolio plus AI résumé tooling: fit scoring, tailored résumé and cover-letter generation, authenticated admin.
-
-**[Sabor Con Flow](https://damilola-elegbede-org.github.io/scf.html)** · _private source, [live site](https://www.saborconflowdance.com)_
-A Boulder salsa studio site rebuilt from Django to Next.js on Vercel, with moderated testimonials, rate-limited forms, and CI on every change.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://damilola-elegbede-org.github.io/github/assets/diagrams/overview.dark.svg">
+  <img src="https://damilola-elegbede-org.github.io/github/assets/diagrams/overview.light.svg" alt="claude-config governs the Claude Code build sessions and the scheduled D's Claude tasks; the build sessions produce A Lo Cubano, damilola.tech and Sabor Con Flow.">
+</picture>
 
 ## How I work
 
-- **Guardrails over good intentions** — every practice ships a detector, and every detector ships proof it can fail.
-- **Evidence over assertion** — correctness over speed, tradeoffs stated in the open.
+Simplify before scaling · every practice ships a check that can fail · decisions written down with their trade-offs.
 
-## Stack
-
-`TypeScript` `Next.js` `React` `Python` `Bun` `Claude API` `MCP` `Vercel` `libSQL/Turso` `GitHub Actions` `Playwright` `Vitest`
+Most source is private. Each [case study](https://damilola.tech/github) shows the architecture, the decisions and the numbers.
