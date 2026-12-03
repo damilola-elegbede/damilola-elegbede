@@ -11,7 +11,7 @@ I still write the code.
 
 | Case                                                                              | What it is                                                                                              | Scale                              |
 | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| [D's Claude: built, then simplified](https://damilola.tech/github/ds-claude.html) | A personal AI operations system, simplified from a 19-agent fleet to plain Claude on 11 scheduled tasks | 1,763 merged PRs in the fleet repo |
+| [D's Claude: built, then simplified](https://damilola.tech/github/ds-claude.html) | A personal AI operations system, simplified from a 19-agent fleet to plain Claude on 12 scheduled tasks | 1,763 merged PRs in the fleet repo |
 | [A Lo Cubano Boulder Fest](https://damilola.tech/github/boulderfest.html)         | Ticketing, two payment rails and door check-in for a live festival                                      | 569 merged PRs                     |
 | [damilola.tech](https://damilola.tech/github/damilola-tech.html)                  | An AI résumé pipeline that is not allowed to invent anything                                            | 3,841 tests                        |
 | [claude-config](https://github.com/damilola-elegbede-org/claude-config)           | The skills, hooks and gates that govern every agent session                                             | 386 merged PRs                     |
